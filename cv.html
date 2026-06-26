@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>السيرة الذاتية - أيمن محمد السعيد الحساني</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #eef2f7;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      direction: rtl;
+    }
+    .cv-container {
+      max-width: 1300px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 32px;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+      overflow: hidden;
+    }
+    /* HEADER */
+    .header {
+      background: #0a1a2f;
+      padding: 28px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      color: #fff;
+      border-bottom: 4px solid #c0392b;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    /* تعديل شكل الصورة */
+    .avatar-placeholder {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #c0392b;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #1e3349; /* لون خلفية احتياطي */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .avatar-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .name-title h1 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .name-title .badge {
+      background: #c0392b;
+      padding: 4px 18px;
+      border-radius: 40px;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .header-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 28px;
+      background: rgba(255,255,255,0.05);
+      padding: 10px 24px;
+      border-radius: 60px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .header-contact .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: #e0e7ef;
+    }
+    .header-contact .contact-item i {
+      color: #c0392b;
+      width: 18px;
+    }
+    /* GRID */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 2.4fr;
+      gap: 0;
+      background: #fff;
+    }
+    /* SIDEBAR */
+    .sidebar {
+      background: #f8fafd;
+      padding: 30px 25px;
+      border-left: 1px solid #e9edf4;
+    }
+    .sidebar-section {
+      margin-bottom: 32px;
+    }
+    .sidebar-section h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0a1a2f;
+      border-bottom: 2px solid #c0392b;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sidebar-section h3 i {
+      color: #c0392b;
+    }
+    .edu-item {
+      background: #fff;
+      padding: 14px 16px;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      margin-bottom: 14px;
+      border-right: 4px solid #c0392b;
+    }
+    .edu-item .degree {
+      font-weight: 700;
+      color: #0a1a2f;
+      font-size: 16px;
+    }
+    .edu-item .meta {
+      font-size: 14px;
+      color: #3d4f66;
+      margin-top: 4px;
+    }
+    .edu-item .highlight {
+      color: #c0392b;
+      font-weight: 600;
+    }
+    .license-item {
+      background: #fff;
+      padding: 10px 16px;
+      border-radius: 14px;
+      margin-bottom: 10px;
+      border-right: 4px solid #c0392b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+    }
+    .license-item .lic-name {
+      font-weight: 700;
+      color: #0a1a2f;
+    }
+    .license-item .lic-org {
+      font-size: 14px;
+      color: #3d4f66;
+    }
+    .license-item .lic-year {
+      background: #0a1a2f10;
+      padding: 2px 14px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    /* MAIN CONTENT */
+    .main-content {
+      padding: 30px 35px;
+      background: #ffffff;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0a1a2f;
+      border-bottom: 2px solid #c0392b;
+      padding-bottom: 10px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-title i {
+      color: #c0392b;
+    }
+    .exp-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 18px;
+      align-items: flex-start;
+      background: #fafcff;
+      padding: 14px 18px;
+      border-radius: 20px;
+      border: 1px solid #f0f3f9;
+      transition: 0.15s;
+    }
+    .exp-item:hover {
+      background: #f2f6fe;
+      border-color: #d0d9e8;
+    }
+    .exp-icon {
+      min-width: 44px;
+      height: 44px;
+      background: #0a1a2f;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 20px;
+    }
+    .exp-content {
+      flex: 1;
+    }
+    .exp-content .exp-title {
+      font-weight: 700;
+      font-size: 16px;
+      color: #0a1a2f;
+    }
+    .exp-content .exp-sub {
+      font-weight: 600;
+      color: #1e3349;
+      font-size: 15px;
+      margin: 2px 0 4px;
+    }
+    .exp-content .exp-date {
+      font-size: 14px;
+      color: #6a7b8f;
+      background: #eef2f7;
+      padding: 2px 16px;
+      border-radius: 30px;
+      display: inline-block;
+      margin-top: 4px;
+    }
+    .exp-content .exp-desc {
+      font-size: 14px;
+      color: #2c4059;
+      margin-top: 6px;
+    }
+    .achieve-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px,1fr));
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+    .achieve-card {
+      background: #fafcff;
+      border-radius: 18px;
+      padding: 16px 14px;
+      border: 1px solid #e9edf4;
+    }
+    .achieve-card .achieve-title {
+      font-weight: 700;
+      color: #0a1a2f;
+      font-size: 15px;
+    }
+    .achieve-card .achieve-detail {
+      font-size: 14px;
+      color: #3d4f66;
+      margin-top: 4px;
+    }
+    .achieve-card .achieve-badge {
+      background: #c0392b10;
+      color: #c0392b;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 2px 12px;
+      border-radius: 30px;
+      display: inline-block;
+      margin-top: 6px;
+      border: 1px solid #c0392b20;
+    }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(100px,1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+    .cert-item {
+      background: #f8fafd;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 1/1.3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #e9edf4;
+      transition: 0.2s;
+    }
+    .cert-item:hover {
+      transform: scale(1.02);
+      border-color: #c0392b40;
+    }
+    .cert-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cert-item .placeholder-icon {
+      font-size: 32px;
+      color: #8a9bb0;
+    }
+    @media (max-width: 900px) {
+      .main-grid { grid-template-columns: 1fr; }
+      .sidebar { border-left: none; border-top: 1px solid #e9edf4; }
+      .header { flex-direction: column; align-items: flex-start; gap: 16px; }
+    }
+    @media (max-width: 600px) {
+      .header { padding: 20px; }
+      .main-content { padding: 20px; }
+      .sidebar { padding: 20px; }
+      .exp-item { flex-direction: column; gap: 8px; }
+      .achieve-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .cv-container { border-radius: 0; box-shadow: none; }
+      .exp-item:hover { background: #fafcff; }
+      .cert-item:hover { transform: none; }
+      .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .sidebar { background: #f8fafd; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+<div class="cv-container">
+
+  <!-- HEADER مع الصورة -->
+  <div class="header">
+    <div class="header-left">
+      <!-- حط رابط صورتك الشخصية مكان # -->
+      <div class="avatar-placeholder">
+        <img src="cp.jpeg" alt="صورة شخصية">
+      </div>
+      <div class="name-title">
+        <h1>أيمن محمد السعيد الحساني</h1>
+        <span class="badge"><i class="fas fa-futbol"></i> مدرب كرة قدم</span>
+        <div style="margin-top:6px; font-size:14px; color:#b0c4db;">
+          <i class="fas fa-flag"></i> مصري · متزوج · ٢٠-١٠-١٩٧٧
+        </div>
+      </div>
+    </div>
+    <div class="header-contact">
+      <span class="contact-item"><i class="fas fa-phone-alt"></i> ٠١٠٩٠٧١٠٣٣٣</span>
+      <span class="contact-item"><i class="fas fa-map-marker-alt"></i> تيره مركز نبروه، الدقهلية، مصر</span>
+      <span class="contact-item"><i class="fas fa-language"></i> العربية – الإنجليزية</span>
+    </div>
+  </div>
+
+  <!-- MAIN GRID -->
+  <div class="main-grid">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="sidebar-section">
+        <h3><i class="fas fa-graduation-cap"></i> المؤهلات التعليميه</h3>
+        <div class="edu-item">
+          <div class="degree">ماجستير في علوم الرياضة</div>
+          <div class="meta">عام ٢٠٢٤</div>
+        </div>
+        <div class="edu-item">
+          <div class="degree">بكالوريوس التربية الرياضية</div>
+          <div class="meta">بتقدير <span class="highlight">جيد جداً</span> – تخصص كرة قدم بتقدير <span class="highlight">امتياز</span></div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3><i class="fas fa-id-card"></i> الدورات التدريبية</h3>
+        <div class="license-item"><span><span class="lic-name">CAF A</span> <span class="lic-org">الاتحاد الإفريقي</span></span> <span class="lic-year">٢٠٢٦</span></div>
+        <div class="license-item"><span><span class="lic-name">CAF B</span> <span class="lic-org">الاتحاد الإفريقي</span></span> <span class="lic-year">٢٠١٤</span></div>
+        <div class="license-item"><span><span class="lic-name">CAF C</span> <span class="lic-org">الاتحاد الإفريقي</span></span> <span class="lic-year">٢٠١١</span></div>
+        <div class="license-item"><span><span class="lic-name">تقنين الأحمال</span> <span class="lic-org">جامعة المنصورة</span></span> <span class="lic-year">٢٠١٠</span></div>
+        <div class="license-item"><span><span class="lic-name">UEFA (هانز بيتر)</span> <span class="lic-org">النادي الأهلي</span></span> <span class="lic-year">—</span></div>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+      <!-- EXPERIENCE - FULL LIST -->
+      <div class="section-title"><i class="fas fa-briefcase"></i> الخبرات التدريبية</div>
+
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-trophy"></i></div><div class="exp-content"><div class="exp-title">مدير فني – الفريق الأول، نادي أجا الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠٢٥ – ٢٠٢٦</div><div class="exp-desc">الصعود إلى الممتاز (ب) بدون هزيمة · ١٨ فوز، ٨ تعادلات</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-shield-alt"></i></div><div class="exp-content"><div class="exp-title">مدير فني – أكاديمية نادي الزمالك (فرع المنصورة)</div><div class="exp-sub">أكاديمية كرة قدم</div><div class="exp-date">من عام ٢٠٢٣ وحتى الآن</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-users"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي أجا الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠٢٤ – ٢٠٢٥</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-child"></i></div><div class="exp-content"><div class="exp-title">مدير فني – فريق دكرنس (مواليد ٢٠٠٥)</div><div class="exp-sub">دوري الجمهورية (ب)</div><div class="exp-date">موسم ٢٠٢٤ – ٢٠٢٥</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-futbol"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي بلقاس سيتي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠٢٣ – ٢٠٢٤</div><div class="exp-desc">الصعود إلى الممتاز (ب)</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-star"></i></div><div class="exp-content"><div class="exp-title">مدرب – الفريق الأول، نادي المنصورة الرياضي</div><div class="exp-sub">دوري المحترفين</div><div class="exp-date">موسم ٢٠٢٢ – ٢٠٢٣</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-users"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – فريق المنصورة (مواليد ٢٠٠٨)</div><div class="exp-sub">دوري الجمهورية (ب)</div><div class="exp-date">موسم ٢٠٢٢ – ٢٠٢٣</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-building"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي بني عبيد الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠٢٠ – ٢٠٢١</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-running"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي ميجا سبورت</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠١٩ – ٢٠٢١</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-flag"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي السنبلاوين الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠١٨ – ٢٠١٩</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-school"></i></div><div class="exp-content"><div class="exp-title">مدير فني – أكاديمية نادي الاتحاد السكندري (فرع المنصورة)</div><div class="exp-sub">أكاديمية كرة قدم</div><div class="exp-date">موسم ٢٠٢٠ – ٢٠٢١</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-building"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي بني عبيد الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠١٨ – ٢٠١٩</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-shield-alt"></i></div><div class="exp-content"><div class="exp-title">مدرب – أكاديمية نادي الزمالك (فرع المنصورة)</div><div class="exp-sub">أكاديمية كرة قدم</div><div class="exp-date">موسم ٢٠١٨ – ٢٠١٩</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-futbol"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي شيكو الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠١٧ – ٢٠١٨</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-futbol"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي شيكو الرياضي</div><div class="exp-sub">دوري الدرجة الثالثة</div><div class="exp-date">موسم ٢٠١٦ – ٢٠١٧</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-futbol"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – الفريق الأول، نادي شيكو الرياضي</div><div class="exp-sub">دوري الدرجة الرابعة</div><div class="exp-date">موسم ٢٠١٥ – ٢٠١٦</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-school"></i></div><div class="exp-content"><div class="exp-title">مدير فني – أكاديمية نادي شيكو الرياضي</div><div class="exp-sub">أكاديمية كرة قدم</div><div class="exp-date">موسم ٢٠١٦ – ٢٠١٧</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-user-graduate"></i></div><div class="exp-content"><div class="exp-title">مدرب – أكاديمية نادي شيكو الرياضي</div><div class="exp-sub">أكاديمية كرة قدم</div><div class="exp-date">من عام ٢٠١٤ حتى ٢٠١٦</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-flag"></i></div><div class="exp-content"><div class="exp-title">مدرب عام – منتخب مصر للجامعات المصرية لكرة القدم</div><div class="exp-sub">المنتخب الجامعي</div><div class="exp-date">موسم ٢٠١٥ – ٢٠١٦</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-university"></i></div><div class="exp-content"><div class="exp-title">مدير فني – منتخب جامعة المنصورة لكرة القدم الخماسية</div><div class="exp-sub">منتخب الجامعة</div><div class="exp-date">من عام ٢٠٠٩ وحتى الآن</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-school"></i></div><div class="exp-content"><div class="exp-title">مدرب – أكاديمية القرية الأوليمبية (جامعة المنصورة)</div><div class="exp-sub">أكاديمية</div><div class="exp-date">موسم ٢٠١٢ – ٢٠١٣</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-shield-alt"></i></div><div class="exp-content"><div class="exp-title">مدرب – أكاديمية نادي وادي دجلة (فرع المنصورة)</div><div class="exp-sub">أكاديمية</div><div class="exp-date">موسم ٢٠١١ – ٢٠١٢</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-shield-alt"></i></div><div class="exp-content"><div class="exp-title">مدرب – أكاديمية نادي المقاولون العرب (فرع المنصورة)</div><div class="exp-sub">أكاديمية</div><div class="exp-date">موسم ٢٠١٠ – ٢٠١١</div></div></div>
+      <div class="exp-item"><div class="exp-icon"><i class="fas fa-users"></i></div><div class="exp-content"><div class="exp-title">مدرب – قطاع الناشئين، نادي المنصورة الرياضي</div><div class="exp-sub">قطاع الناشئين</div><div class="exp-date">من عام ٢٠٠٨ حتى ٢٠١٣</div></div></div>
+
+      <!-- ACHIEVEMENTS -->
+      <div class="section-title" style="margin-top:36px;"><i class="fas fa-medal"></i> الإنجازات التدريبية</div>
+      <div class="achieve-grid">
+        <div class="achieve-card"><div class="achieve-title">الصعود · نادي أجا</div><div class="achieve-detail">من الثالثة إلى الممتاز (ب) بدون هزيمة</div><span class="achieve-badge">١٨ فوز · ٨ تعادلات</span></div>
+        <div class="achieve-card"><div class="achieve-title">الصعود · بلقاس سيتي</div><div class="achieve-detail">إلى الممتاز (ب) ٢٠٢٣-٢٠٢٤</div></div>
+        <div class="achieve-card"><div class="achieve-title">المركز الأول · جامعة المنصورة</div><div class="achieve-detail">دوري الجامعات (الشهيد الرفاعي) ٢٠٢٣-٢٠٢٤</div></div>
+        <div class="achieve-card"><div class="achieve-title">دور الـ٣٢ · كأس مصر</div><div class="achieve-detail">مع نادي بني عبيد ٢٠٢٠-٢٠٢١</div></div>
+        <div class="achieve-card"><div class="achieve-title">المركز الثاني · المنصورة ٢٠٠٨</div><div class="achieve-detail">دوري الجمهورية (ب) ٢٠٢٢-٢٠٢٣</div></div>
+        <div class="achieve-card"><div class="achieve-title">الصعود · شيكو الرياضي</div><div class="achieve-detail">من الرابعة إلى الثالثة ٢٠١٥-٢٠١٦</div></div>
+        <div class="achieve-card"><div class="achieve-title">المركز الأول · خماسي الجامعات</div><div class="achieve-detail">أسبوع شباب الجامعات ٢٠١٥</div></div>
+        <div class="achieve-card"><div class="achieve-title">البطولة العربية · خماسي</div><div class="achieve-detail">المركز الأول ٢٠١٤-٢٠١٥ والمركز الثاني ٢٠١١-٢٠١٢</div></div>
+        <div class="achieve-card"><div class="achieve-title">دوري الجامعات · خماسي</div><div class="achieve-detail">المركز الأول ٢٠٠٩-٢٠١٠ و٢٠١٢-٢٠١٣</div></div>
+      </div>
+
+      <!-- CERTIFICATES GALLERY -->
+<div class="section-title" style="margin-top:36px;"><i class="fas fa-image"></i> صور الشهادات والكارنيهات</div>
+<div class="cert-grid">
+  <!-- الصور دي جاهزة، استبدل الرابط بـ src الصحيح لكل صورة -->
+  <div class="cert-item">
+    <img src="11.jpeg" alt="شهادة 1">
+  </div>
+  <div class="cert-item">
+    <img src="1.jpeg" alt="شهادة 2">
+  </div>
+  <div class="cert-item">
+    <img src="2.jpeg" alt="شهادة 3">
+  </div>
+  <div class="cert-item">
+    <img src="12.jpeg" alt="شهادة 4">
+  </div>
+  <div class="cert-item">
+    <img src="111.jpeg" alt="شهادة 5">
+  </div>
+  <div class="cert-item">
+    <img src="21.jpeg" alt="شهادة 6">
+  </div>
+  <div class="cert-item">
+    <img src="112.jpeg" alt="شهادة 7">
+  </div>
+  <div class="cert-item">
+    <img src="113.jpeg" alt="شهادة 8">
+  </div>
+  <div class="cert-item">
+    <img src="121.jpeg" alt="شهادة 9">
+  </div>
+  <div class="cert-item">
+    <img src="1122.jpeg" alt="شهادة 10">
+  </div>
+  <div class="cert-item">
+    <img src="1212.jpeg" alt="شهادة 11">
+  </div>
+  <div class="cert-item">
+    <img src="39.jpeg" alt="شهادة 22">
+  </div>
+  <div class="cert-item">
+    <img src="1213.jpeg" alt="شهادة 13">
+  </div>
+  <div class="cert-item">
+    <img src="1231.jpeg" alt="شهادة 14">
+  </div>
+  <div class="cert-item">
+    <img src="1232.jpeg" alt="شهادة 15">
+  </div>
+  <div class="cert-item">
+    <img src="1233.jpeg" alt="شهادة 16">
+  </div>
+  <div class="cert-item">
+    <img src="30.jpeg" alt="شهادة 17">
+  </div>
+  <div class="cert-item">
+    <img src="31.jpeg" alt="شهادة 18">
+  </div>
+  <div class="cert-item">
+    <img src="32.jpeg" alt="شهادة 19">
+  </div>
+  <div class="cert-item">
+    <img src="33.jpeg" alt="شهادة 20">
+  </div>
+  <div class="cert-item">
+    <img src="34.jpeg" alt="شهادة 21">
+  </div>
+
+</div>
+<div style="font-size:13px; color:#6a7b8f; margin-top:14px; background:#f4f7fc; padding:6px 18px; border-radius:40px; display:inline-block;">
+  <i class="fas fa-images"></i> معرض الشهادات
+</div>1
+    </div>
+  </div>
+
+  <div style="background:#f8fafd; padding:10px 30px; border-top:1px solid #e9edf4; font-size:13px; color:#6a7b8f; display:flex; justify-content:space-between; flex-wrap:wrap;">
+    <span><i class="fas fa-futbol"></i> أيمن محمد السعيد الحساني – مدرب كرة قدم</span>
+    <span><i class="fas fa-certificate"></i> CAF A · UEFA · ماجستير ٢٠٢٤</span>
+  </div>
+
+</div>
+</body>
+</html>
